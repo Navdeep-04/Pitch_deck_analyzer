@@ -37,3 +37,7 @@ uvicorn main:app --reload
 ```
 
 Open your browser at `http://127.0.0.1:8000/` to upload a pitch deck PDF and search slides (or use `http://127.0.0.1:8000/docs` for the Swagger API).
+
+## Sample Output
+
+![Startup Pitch Deck Analyzer Output](assets/output.jpg)
